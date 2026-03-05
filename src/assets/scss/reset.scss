@@ -1,0 +1,21 @@
+@import "~@/element-variables";
+
+html, body, div, p, ul, ol, li, span, select, option, section, header, footer, main, aside {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+// 文字型警告按钮
+.button-text--danger {
+    color: $--color-danger !important;
+    font-size: 14px;
+}
